@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1755757124654,
+    "accountName": "John Doe",
+    "accountNumber": "****7890",
+    "bankName": "First Bank",
+    "amount": 500,
+    "status": "declined",
+    "date": "2025-08-21T06:18:44.654Z"
+  },
+  {
+    "id": 1755757156966,
+    "accountName": "John Doe",
+    "accountNumber": "****7890",
+    "bankName": "First Bank",
+    "amount": 500,
+    "status": "approved",
+    "date": "2025-08-21T06:19:16.966Z"
+  },
+  {
+    "id": 1755757187480,
+    "accountName": "John Sepati",
+    "accountNumber": "****7890",
+    "bankName": "FNB",
+    "amount": 500,
+    "status": "approved",
+    "date": "2025-08-21T06:19:47.480Z"
+  },
+  {
+    "id": 1755757273319,
+    "accountName": "John Sepati",
+    "accountNumber": "****7890",
+    "bankName": "FNB",
+    "amount": "500",
+    "status": "approved",
+    "date": "2025-08-21T06:21:13.319Z"
+  }
+]
